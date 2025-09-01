@@ -1,0 +1,2 @@
+docker build --no-cache -t company-scraper .
+docker run --rm -v ${PWD}:/app company-scraper
